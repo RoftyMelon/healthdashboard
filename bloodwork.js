@@ -1163,7 +1163,7 @@ window.BLOODWORK =
        "url": "https://theordinary.com/fr-fr/sérum-multi-peptides-peptides-de-cuivre-1-100625.html"
       },
       {
-       "n": "Cream - Tretinoin 0.05%",
+       "n": "Cream - Tretinoin",
        "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/67020138/extrait"
       },
       {
