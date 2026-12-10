@@ -933,7 +933,7 @@ setTimeout(()=>{
   }
   {
     const pre=DATA.DIET.meals.find(m=>m.id==='presnack'),dinner=DATA.DIET.meals.find(m=>m.id==='dinner');
-    const wa=pre&&pre.items.find(x=>x&&x.n==='Walnuts + almonds + 2 Brazil nuts');
+    const wa=pre&&pre.items.find(x=>x&&x.n==='Walnuts + almonds + brazil nuts');
     const pi=dinner&&dinner.items.find(x=>x&&x.n==='Pistachios');
     const cocoa=DATA.DIET.meals.flatMap(m=>(m.items||[]).filter(x=>x&&x.n==='Cocoa powder').map(x=>({meal:m.id,item:x})));
     const chocolate=DATA.DIET.meals.flatMap(m=>(m.items||[]).filter(x=>x&&x.n==='Dark chocolate').map(x=>({meal:m.id,item:x})));

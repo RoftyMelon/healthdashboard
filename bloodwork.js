@@ -3277,7 +3277,7 @@ window.BLOODWORK =
       }
      },
      {
-      "n": "Walnuts + almonds + 2 Brazil nuts",
+      "n": "Walnuts + almonds + brazil nuts",
       "amt": "~31g",
       "info": {
        "Ingredients": [
