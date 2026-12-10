@@ -933,14 +933,14 @@ setTimeout(()=>{
   }
   {
     const pre=DATA.DIET.meals.find(m=>m.id==='presnack'),dinner=DATA.DIET.meals.find(m=>m.id==='dinner');
-    const wa=pre&&pre.items.find(x=>x&&x.n==='Walnuts + almonds');
+    const wa=pre&&pre.items.find(x=>x&&x.n==='Walnuts + almonds + 2 Brazil nuts');
     const pi=dinner&&dinner.items.find(x=>x&&x.n==='Pistachios');
     const cocoa=DATA.DIET.meals.flatMap(m=>(m.items||[]).filter(x=>x&&x.n==='Cocoa powder').map(x=>({meal:m.id,item:x})));
     const chocolate=DATA.DIET.meals.flatMap(m=>(m.items||[]).filter(x=>x&&x.n==='Dark chocolate').map(x=>({meal:m.id,item:x})));
     ok('walnuts and almonds sit with the muesli; dinner keeps pistachios',
-      wa&&wa.amt==='~22g'&&pi&&pi.amt==='~8g'&&
-      JSON.stringify(wa.info).includes('Walnut 12g, almond 10g')&&
-      JSON.stringify(wa.info.Notes)===JSON.stringify([['','3 Walnuts'],['','8 Almonds']])&&
+      wa&&wa.amt==='~31g'&&pi&&pi.amt==='~8g'&&
+      wa.info.Ingredients[0][1]==='3 walnuts (~12g), 8 almonds (~10g), 2 Brazil nuts (~9g)'&&
+      !pre.items.some(x=>x&&x.n==='Brazil nuts')&&
       JSON.stringify(pi.info).includes('Pistachio 8g'),'split correctly');
     ok('the 10g cocoa powder serving replaces standalone chocolate with no change date',
       cocoa.length===1&&cocoa[0].meal==='presnack'&&cocoa[0].item.amt==='10g'&&

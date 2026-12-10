@@ -3277,78 +3277,28 @@ window.BLOODWORK =
       }
      },
      {
-      "n": "Walnuts + almonds",
-      "amt": "~22g",
+      "n": "Walnuts + almonds + 2 Brazil nuts",
+      "amt": "~31g",
       "info": {
        "Ingredients": [
-        [
-         "",
-         "Walnut 12g, almond 10g"
-        ]
+        ["", "3 walnuts (~12g), 8 almonds (~10g), 2 Brazil nuts (~9g)"]
        ],
-       "Macronutrients — per ~22g": [
-        [
-         "Energy",
-         "135kcal",
-         "7%"
-        ],
-        [
-         "Protein",
-         "4g",
-         "8%"
-        ],
-        [
-         "Fat",
-         "13g",
-         "19%"
-        ],
-        [
-         "Fibre",
-         "2g"
-        ]
+       "Macronutrients — per ~31g": [
+        ["Energy", "196kcal", "10%"],
+        ["Protein", "5.3g", "11%"],
+        ["Fat", "19.3g", "28%"],
+        ["– saturates", "1.5g"],
+        ["Carbs", "0.4g"],
+        ["Fibre", "2.7g"]
        ],
        "Standouts": [
-        [
-         "Omega-3 (ALA)",
-         "1.2g"
-        ],
-        [
-         "Vitamin E",
-         "2.4mg",
-         "20%"
-        ],
-        [
-         "Magnesium",
-         "46mg",
-         "12%"
-        ]
+        ["Omega-3 (ALA)", "1.2g from walnuts and almonds"],
+        ["Vitamin E", "2.4mg from walnuts and almonds"],
+        ["Magnesium", "46mg from walnuts and almonds"],
+        ["Selenium", "~136–182mcg from the Brazil nuts (varies by nut)"]
        ],
        "Notes": [
-        [
-         "",
-         "3 Walnuts"
-        ],
-        [
-         "",
-         "8 Almonds"
-        ]
-       ]
-      }
-     },
-     {
-      "n": "Brazil nuts",
-      "amt": "2 nuts (~9g)",
-      "info": {
-       "Macronutrients — per ~9g": [
-        ["Energy", "61kcal", "3%"],
-        ["Protein", "1.3g", "3%"],
-        ["Fat", "6.3g", "9%"],
-        ["– saturates", "1.5g", "8%"],
-        ["Carbs", "0.4g", "0%"],
-        ["Fibre", "0.7g"]
-       ],
-       "Standouts": [
-        ["Selenium", "~136–182mcg (varies by nut)"]
+        ["", "Carb and saturated fat values include only the Brazil nuts."]
        ]
       }
      },
