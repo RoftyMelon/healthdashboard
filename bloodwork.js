@@ -3337,18 +3337,18 @@ window.BLOODWORK =
      },
      {
       "n": "Brazil nuts",
-      "amt": "3 nuts (~14g)",
+      "amt": "2 nuts (~9g)",
       "info": {
-       "Macronutrients — per ~14g": [
-        ["Energy", "92kcal", "5%"],
-        ["Protein", "2g", "4%"],
-        ["Fat", "9.4g", "13%"],
-        ["– saturates", "2.3g", "12%"],
-        ["Carbs", "0.6g", "0%"],
-        ["Fibre", "1.1g"]
+       "Macronutrients — per ~9g": [
+        ["Energy", "61kcal", "3%"],
+        ["Protein", "1.3g", "3%"],
+        ["Fat", "6.3g", "9%"],
+        ["– saturates", "1.5g", "8%"],
+        ["Carbs", "0.4g", "0%"],
+        ["Fibre", "0.7g"]
        ],
        "Standouts": [
-        ["Selenium", "~204–273mcg (varies by nut)"]
+        ["Selenium", "~136–182mcg (varies by nut)"]
        ]
       }
      },
