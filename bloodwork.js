@@ -1135,12 +1135,13 @@ window.BLOODWORK =
  "CARE": [
   {
    "id": "face",
-   "t": "Skincare routine",
+   "t": "",
    "groups": [
     {
      "t": "Morning",
      "icon": "sun",
      "items": [
+      "Interdental brushes",
       "Serum - Finasteride 0.1% + Minoxidil 5%",
       "Serum - Salicylic Acid 2%",
       {
@@ -1154,9 +1155,10 @@ window.BLOODWORK =
      ]
     },
     {
-     "t": "Before sleep",
+     "t": "Evening",
      "icon": "moon",
      "items": [
+      "Thread floss",
       "Serum - Finasteride 0.1% + Minoxidil 5%",
       {
        "n": "Serum - Multi-Peptide",
@@ -1185,26 +1187,6 @@ window.BLOODWORK =
    "notes": [
     "Body lotion 12% AHA while still wet after morning shower",
     "Microneedling → Multi-Peptide → Infadolan. Face 0.5mm-1mm, up to 2mm in thick areas; scalp 0.5mm"
-   ]
-  },
-  {
-   "id": "dental",
-   "t": "Dental",
-   "groups": [
-    {
-     "t": "Daily",
-     "items": [
-      "Water jet + toothbrush 2-3x/day",
-      "Alternate thread floss & interdental brushes"
-     ]
-    },
-    {
-     "t": "Yearly",
-     "items": [
-      "Dental scaling",
-      "Carbamide peroxide 10-15%, applied with custom dental tray (6h/day for 10 days)"
-     ]
-    }
    ]
   },
   {

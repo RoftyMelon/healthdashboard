@@ -1,6 +1,6 @@
 <meta charset="utf-8">
 <title>Health dashboard</title>
-<meta name="health-dashboard-viewer-version" content="1.12.28">
+<meta name="health-dashboard-viewer-version" content="1.12.29">
 <!-- minimum-scale pins iOS: switching back to the wide markers table from a narrow page
      otherwise re-runs Safari's fit-to-width and zooms the whole page out -->
 <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
@@ -3796,7 +3796,7 @@ function renderPage(p){
     const cgn=a=>(a||[]).map(n=>`<div class="cgnote">${esc(n)}</div>`).join('');
     const notes=cgn(c.notesPre)+(!(c.notes||[]).length?''
       :(c.notesT?`<div class="cnoteh">${esc(c.notesT)}</div>`:'')+cgn(c.notes));
-    return `<div class="ccard"${c.id?` data-care="${esc(c.id)}"`:''}><b>${esc(c.t)}</b>${inner}${notes}</div>`;}).join('')+`</div>`;
+    return `<div class="ccard"${c.id?` data-care="${esc(c.id)}"`:''}>${c.t?`<b>${esc(c.t)}</b>`:''}${inner}${notes}</div>`;}).join('')+`</div>`;
   /* A CARE card carrying .tier renders as a page tier instead — the Stack's parked-list treatment,
      borrowed deliberately. There, DAILY is a card per group and the parking lot is a plain list,
      and that contrast IS the hierarchy: a card is a bounded set you act on every morning, a list
@@ -3929,7 +3929,7 @@ function renderPage(p){
     // rules key off that exact position — `.gwrap+.pgtier`, `.gwrap+.pgtier+.pgsec.stk` and
     // `.gwrap+.pgtier+.pgsec .tipw .exinfo` — so moving this inside the wrapper drops the tier's
     // top margin, its 356px measure AND its tooltip width, all three silently.
-    h=`<div class="pgh">Grooming</div><div class="pgsub">${CARE.map(c=>esc(c.t)).join(' &middot; ')}</div>`+
+    h=`<div class="pgh">Grooming</div><div class="pgsub">${CARE.filter(c=>c.t).map(c=>esc(c.t)).join(' &middot; ')}</div>`+
       `<div class="gwrap">`+
         (grids.length?`<div class="cgscroll">`+grids.map(careGrid).join('')+`</div>`:'')+   // no grid left → no empty scroller
         cardRow(CARE.filter(c=>!c.schedule&&!c.tier),'wide')+
