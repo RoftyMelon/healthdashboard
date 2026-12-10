@@ -3336,6 +3336,23 @@ window.BLOODWORK =
       }
      },
      {
+      "n": "Brazil nuts",
+      "amt": "3 nuts (~14g)",
+      "info": {
+       "Macronutrients — per ~14g": [
+        ["Energy", "92kcal", "5%"],
+        ["Protein", "2g", "4%"],
+        ["Fat", "9.4g", "13%"],
+        ["– saturates", "2.3g", "12%"],
+        ["Carbs", "0.6g", "0%"],
+        ["Fibre", "1.1g"]
+       ],
+       "Standouts": [
+        ["Selenium", "~204–273mcg (varies by nut)"]
+       ]
+      }
+     },
+     {
       "n": "Cocoa powder",
       "amt": "10g",
       "info": {
