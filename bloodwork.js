@@ -3033,49 +3033,43 @@ window.BLOODWORK =
     "at": "07:15",
     "items": [
      {
-      "n": "Granola (dark chocolate)",
+      "n": "Oat flakes",
       "amt": "80g",
       "info": {
-       "Ingredients": [
-        [
-         "",
-         "Wholegrain oat flakes 59%, barley flakes 25%, chicory root fibre, vegetable oil (rapeseed and sunflower), dark chocolate chips 5%, dried coconut, sunflower seeds, natural flavouring"
-        ]
-       ],
        "Macronutrients — per 80g": [
         [
          "Energy",
-         "307kcal",
+         "291kcal",
          "15%"
         ],
         [
          "Protein",
-         "8.7g",
-         "17%"
+         "8.8g",
+         "18%"
         ],
         [
          "Fat",
-         "9.8g",
-         "14%"
+         "5.7g",
+         "8%"
         ],
         [
          "– saturates",
-         "2.3g",
-         "12%"
+         "1.0g",
+         "5%"
         ],
         [
          "Carbs",
-         "39g",
-         "15%"
+         "46g",
+         "18%"
         ],
         [
          "– sugars",
-         "3.6g",
-         "4%"
+         "1.4g",
+         "2%"
         ],
         [
          "Fibre",
-         "13.4g"
+         "8.8g"
         ],
         [
          "Salt",
@@ -3085,24 +3079,21 @@ window.BLOODWORK =
        ],
        "Standouts": [
         [
-         "Phosphorus",
-         "222mg",
-         "32%"
-        ],
-        [
-         "Magnesium",
-         "70mg",
-         "19%"
+         "Beta-glucan",
+         "3.2g"
         ],
         [
          "Iron",
-         "2.4mg",
-         "17%"
+         "3.4mg"
+        ],
+        [
+         "Magnesium",
+         "101mg",
+         "27%"
         ],
         [
          "Zinc",
-         "1.6mg",
-         "16%"
+         "2.9mg"
         ]
        ]
       }
