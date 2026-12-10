@@ -1179,7 +1179,7 @@ window.BLOODWORK =
     }
    ],
    "notesPre": [
-    "Glycolic 7% once a week instead of Peptides and Tretinoin 0.05%, on a day without needling"
+    "Glycolic 7% once a week instead of Peptides and Tretinoin, on a day without needling"
    ],
    "notesT": "Sunday",
    "notes": [
