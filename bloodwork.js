@@ -3099,45 +3099,39 @@ window.BLOODWORK =
       }
      },
      {
-      "n": "Fromage blanc 0%",
-      "amt": "200g",
+      "n": "Semi-skimmed milk",
+      "amt": "200mL",
       "info": {
-       "Ingredients": [
-        [
-         "",
-         "Pasteurised skimmed milk, lactic ferments"
-        ]
-       ],
-       "Macronutrients — per 200g": [
+       "Macronutrients — per 200mL": [
         [
          "Energy",
-         "108kcal",
+         "92kcal",
          "5%"
         ],
         [
          "Protein",
-         "17g",
-         "34%"
+         "6.6g",
+         "13%"
         ],
         [
          "Fat",
-         "1.0g",
-         "1%"
+         "3g",
+         "4%"
         ],
         [
          "– saturates",
-         "0.4g",
-         "2%"
+         "2g",
+         "10%"
         ],
         [
          "Carbs",
-         "9.8g",
+         "9.6g",
          "4%"
         ],
         [
          "– sugars",
-         "8.8g",
-         "10%"
+         "9.6g",
+         "11%"
         ],
         [
          "Salt",
@@ -3150,12 +3144,6 @@ window.BLOODWORK =
          "Calcium",
          "240mg",
          "30%"
-        ]
-       ],
-       "Changes": [
-        [
-         "1 Aug 2026",
-         "added"
         ]
        ]
       }
