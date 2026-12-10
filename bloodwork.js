@@ -1163,8 +1163,8 @@ window.BLOODWORK =
        "url": "https://theordinary.com/fr-fr/sérum-multi-peptides-peptides-de-cuivre-1-100625.html"
       },
       {
-       "n": "Emulsion - Retinal 0.2%",
-       "url": "https://geekandgorgeous.com/products/a-game-20"
+       "n": "Cream - Tretinoin 0.05%",
+       "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/67020138/extrait"
       },
       {
        "n": "Moisturizer - Noreva Xerodiane CERA+",
@@ -1179,7 +1179,7 @@ window.BLOODWORK =
     }
    ],
    "notesPre": [
-    "Glycolic 7% once a week instead of Peptides and Retinal, on a day without needling"
+    "Glycolic 7% once a week instead of Peptides and Tretinoin 0.05%, on a day without needling"
    ],
    "notesT": "Sunday",
    "notes": [
