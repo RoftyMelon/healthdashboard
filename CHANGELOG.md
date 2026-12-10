@@ -3,6 +3,10 @@
 Only changes shared by the personal dashboard and Starter belong here. Personal health-data edits
 remain in the personal repository history.
 
+## Viewer 1.12.31 · Schema 2 · 2026-12-10
+
+- Support opening an attached photo from a Records row.
+
 ## Viewer 1.12.30 · Schema 2 · 2026-12-10
 
 - Remove the subtitle beneath Grooming.

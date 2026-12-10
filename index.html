@@ -1,6 +1,6 @@
 <meta charset="utf-8">
 <title>Health dashboard</title>
-<meta name="health-dashboard-viewer-version" content="1.12.30">
+<meta name="health-dashboard-viewer-version" content="1.12.31">
 <!-- minimum-scale pins iOS: switching back to the wide markers table from a narrow page
      otherwise re-runs Safari's fit-to-width and zooms the whole page out -->
 <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
@@ -2033,6 +2033,10 @@ function audit(j){
         r.some(v=>typeof v!=='string'||!v.trim()))
         bad.push(`RECORD "${sec.t}": every row must be [label, value, optional detail] with non-empty text`);});
       if(sec.groupRows!==undefined&&typeof sec.groupRows!=='boolean')bad.push(`RECORD "${sec.t}": groupRows must be boolean`);
+      if(sec.photos!==undefined&&(!sec.photos||typeof sec.photos!=='object'||Array.isArray(sec.photos)||
+        Object.entries(sec.photos).some(([label,path])=>!Array.isArray(sec.rows)||!sec.rows.some(row=>Array.isArray(row)&&row[0]===label)||
+          typeof path!=='string'||!/^record-photos\/[\w-]+\.(?:jpe?g|png)$/i.test(path))))
+        bad.push(`RECORD "${sec.t}": photo links must match a row and a local image`);
       if(sec.sourceOnly!==undefined&&typeof sec.sourceOnly!=='boolean')bad.push(`RECORD "${sec.t}": sourceOnly must be boolean`);
       if(sec.subsections!==undefined){
         if(nested)bad.push(`RECORD "${sec.t}": subsections may only be nested one level`);
@@ -3720,7 +3724,9 @@ function recordRowsHTML(sec){
     if(!group){group={label:row[0],values:[]};groups.push(group);if(sec.groupRows)byLabel.set(row[0],group);}
     group.values.push(row);
   }
-  return groups.map(group=>`<div class="recrow${group.label.length>44?' reclong':''}"><dt class="reclabel">${esc(group.label)}</dt>`+
+  const photoLink=label=>sec.photos&&Object.hasOwn(sec.photos,label)
+    ? ` <a href="${esc(sec.photos[label])}" target="_blank" rel="noopener noreferrer" aria-label="View photo for ${esc(label)}">Photo</a>` : '';
+  return groups.map(group=>`<div class="recrow${group.label.length>44?' reclong':''}"><dt class="reclabel">${esc(group.label)}${photoLink(group.label)}</dt>`+
     `<dd class="recvalue${sec.groupRows?' recvalues':''}">`+group.values.map(row=>{
       const value=sec.groupRows?`<span class="recdate">${esc(row[1])}</span>`:esc(row[1]);
       return row[2]?`<details class="recdetail"><summary aria-label="${esc('Details for '+group.label+' — '+row[1])}">${value}</summary><div class="recmetatext">${esc(row[2])}</div></details>`:value;

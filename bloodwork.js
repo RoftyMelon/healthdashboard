@@ -2511,6 +2511,7 @@ window.BLOODWORK =
    {
     "t": "Vaccinations",
     "groupRows": true,
+    "photos": {"Gardasil 9 (HPV)": "record-photos/gardasil-9.jpg"},
     "rows": [
      ["DTP + HIBest", "7 Apr 1995"],
      ["DTP + HIBest", "14 Jun 1995"],

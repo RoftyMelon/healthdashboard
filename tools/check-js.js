@@ -263,7 +263,7 @@ setTimeout(()=>{
    ok('Records group the 14 vaccine dates under 9 exact vaccine names',
      classCount('recrow')===9&&classCount('recdate')===14);
    ok('Records render every vaccine and date without losing a lot detail',
-     expected.every(([name,date,detail])=>vaccineHTML.includes('>'+name+'<')&&
+     expected.every(([name,date,detail])=>vaccineHTML.replace(/ <a href="record-photos\/[^"]+"[^>]*>Photo<\/a>/g,'').includes('>'+name+'<')&&
        vaccineHTML.includes('>'+date+'<')&&(!detail||vaccineHTML.includes('>'+detail+'<')))&&
      n.pages.innerHTML.includes(vaccineHTML));
    ok('the three vaccine lots are closed, date-labelled detail disclosures',
