@@ -1,6 +1,6 @@
 <meta charset="utf-8">
 <title>Health dashboard</title>
-<meta name="health-dashboard-viewer-version" content="1.12.29">
+<meta name="health-dashboard-viewer-version" content="1.12.30">
 <!-- minimum-scale pins iOS: switching back to the wide markers table from a narrow page
      otherwise re-runs Safari's fit-to-width and zooms the whole page out -->
 <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
@@ -3929,7 +3929,7 @@ function renderPage(p){
     // rules key off that exact position — `.gwrap+.pgtier`, `.gwrap+.pgtier+.pgsec.stk` and
     // `.gwrap+.pgtier+.pgsec .tipw .exinfo` — so moving this inside the wrapper drops the tier's
     // top margin, its 356px measure AND its tooltip width, all three silently.
-    h=`<div class="pgh">Grooming</div><div class="pgsub">${CARE.filter(c=>c.t).map(c=>esc(c.t)).join(' &middot; ')}</div>`+
+    h=`<div class="pgh">Grooming</div>`+
       `<div class="gwrap">`+
         (grids.length?`<div class="cgscroll">`+grids.map(careGrid).join('')+`</div>`:'')+   // no grid left → no empty scroller
         cardRow(CARE.filter(c=>!c.schedule&&!c.tier),'wide')+

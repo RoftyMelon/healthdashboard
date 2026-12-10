@@ -3,6 +3,10 @@
 Only changes shared by the personal dashboard and Starter belong here. Personal health-data edits
 remain in the personal repository history.
 
+## Viewer 1.12.30 · Schema 2 · 2026-12-10
+
+- Remove the subtitle beneath Grooming.
+
 ## Viewer 1.12.29 · Schema 2 · 2026-12-10
 
 - Support untitled grooming cards without empty headings or stray subtitle separators.
