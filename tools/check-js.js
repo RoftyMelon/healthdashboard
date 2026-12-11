@@ -913,7 +913,7 @@ setTimeout(()=>{
     ok('nutritional profile follows the Weekly rotation',wi>=0&&pi>wi,'below Weekly');
     ok('nutritional profile shows equal-choice averages including Weekly',
       H.includes('~3,200 kcal')&&H.includes('~167 g')&&!H.includes('g/kg')&&
-      H.includes('~255 g')&&H.includes('~160 g')&&H.includes('~56 g')&&H.includes('~32 g')&&
+      H.includes('~257 g')&&H.includes('~160 g')&&H.includes('~56 g')&&H.includes('~34 g')&&
       !H.includes('Weekly starter adds')&&!H.includes('Approximate daily intake')&&
       !H.includes('Ranges reflect')&&!H.includes('class="dpbasis"')&&!H.includes('class="dpnote"'),
       'current averages'); }

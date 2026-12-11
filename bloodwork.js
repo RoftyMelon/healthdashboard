@@ -3287,8 +3287,8 @@ window.BLOODWORK =
         ["Energy", "196kcal", "10%"],
         ["Protein", "5.3g", "11%"],
         ["Fat", "19.3g", "28%"],
-        ["– saturates", "1.5g"],
-        ["Carbs", "0.4g"],
+        ["– saturates", "2.6g"],
+        ["Carbs", "2.1g"],
         ["Fibre", "2.7g"]
        ],
        "Standouts": [
@@ -3296,9 +3296,6 @@ window.BLOODWORK =
         ["Vitamin E", "2.4mg from walnuts and almonds"],
         ["Magnesium", "46mg from walnuts and almonds"],
         ["Selenium", "~136–182mcg from the Brazil nuts (varies by nut)"]
-       ],
-       "Notes": [
-        ["", "Carb and saturated fat values include only the Brazil nuts."]
        ]
       }
      },
